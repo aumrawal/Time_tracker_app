@@ -1,0 +1,23 @@
+# System Requirements
+# Note: this is a Node.js/Electron project — npm dependencies are in package.json.
+# This file documents the system-level prerequisites needed to build and run the app.
+
+# Runtime
+Node.js >= 18.0.0
+npm >= 9.0.0
+
+# Platform
+macOS 12 (Monterey) or later
+Apple Silicon (arm64) recommended — electron-builder is configured for arm64 targets
+
+# Optional (for building distributable)
+# electron-builder packages the app; no extra system tools needed beyond Node.js
+
+# Install dependencies
+#   npm install
+
+# Dev server (Electron + Vite hot reload)
+#   npm run dev
+
+# Production build → dist-electron/
+#   npm run build:mac
